@@ -11,7 +11,7 @@ The bookstore manager wanted to charge a $10 no-show fee, so we analyzed 1,300+ 
 * **Demo Controls:** Includes a date stepper (`+1 Day`), simulated booking form, browser `localStorage` persistence, and a **Reset demo data** button.
 
 ## Quick Test
-1. Go to the **Reminders & Cancellations** tab and create a simulated booking 10 days out from the **Simulated Demo Date**`.
+1. Go to the **Reminders & Cancellations** tab and create a simulated booking 10 days out from the **Simulated Demo Date**.
 2. Move the **Simulated Demo Date** forward to 7 days before the session, then 2 days (48h) before, to trigger the reminder and confirmation emails in the outbox.
 3. Either click **Confirm** within 24 hours, or step past the 24-hour window to watch it auto-cancel and reopen the seat.
 
