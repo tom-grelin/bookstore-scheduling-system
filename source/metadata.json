@@ -1,0 +1,6 @@
+{
+  "name": "Neighborhood Bookstore Scheduling & Confirmations",
+  "description": "Operations dashboard and automated reminder, confirmation, and seat-reopening prototype for Neighborhood Bookstore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
